@@ -1,55 +1,59 @@
-<h1 align="center">
-  <svg width="500" height="150" viewBox="0 0 500 150" xmlns="http://www.w3.org/2000/svg">
-    <defs>
-      <linearGradient id="gradient" x1="0%" y1="0%" x2="100%" y2="0%">
-        <stop offset="0%" stop-color="#ff00cc">
-          <animate attributeName="stop-color"
-            values="#ff00cc;#3333ff;#00ffff;#ff00cc"
-            dur="4s" repeatCount="indefinite"/>
-        </stop>
-        <stop offset="100%" stop-color="#3333ff">
-          <animate attributeName="stop-color"
-            values="#3333ff;#00ffff;#ff00cc;#3333ff"
-            dur="4s" repeatCount="indefinite"/>
-        </stop>
-      </linearGradient>
+<div align="center">
 
-      <filter id="glow">
-        <feGaussianBlur stdDeviation="4" result="blur"/>
-        <feMerge>
-          <feMergeNode in="blur"/>
-          <feMergeNode in="SourceGraphic"/>
-        </feMerge>
-      </filter>
-    </defs>
+<svg width="100%" height="180" viewBox="0 0 900 180" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#5B21B6">
+        <animate attributeName="stop-color"
+          values="#5B21B6;#7C3AED;#2563EB;#5B21B6"
+          dur="6s" repeatCount="indefinite"/>
+      </stop>
 
-    <path
-      d="M 0 85 Q 62 35 125 85 T 250 85 T 375 85 T 500 85"
-      fill="none"
-      stroke="url(#gradient)"
-      stroke-width="0"
+      <stop offset="50%" stop-color="#7C3AED">
+        <animate attributeName="stop-color"
+          values="#7C3AED;#2563EB;#8B5CF6;#7C3AED"
+          dur="6s" repeatCount="indefinite"/>
+      </stop>
+
+      <stop offset="100%" stop-color="#2563EB">
+        <animate attributeName="stop-color"
+          values="#2563EB;#8B5CF6;#5B21B6;#2563EB"
+          dur="6s" repeatCount="indefinite"/>
+      </stop>
+    </linearGradient>
+
+    <filter id="shadow">
+      <feGaussianBlur stdDeviation="8"/>
+    </filter>
+  </defs>
+
+  <rect
+    x="8"
+    y="8"
+    width="884"
+    height="164"
+    rx="28"
+    fill="url(#bg)"
+  />
+
+  <text
+    x="450"
+    y="108"
+    text-anchor="middle"
+    font-family="Arial, Helvetica, sans-serif"
+    font-size="72"
+    font-weight="900"
+    letter-spacing="10"
+    fill="white"
+  >
+    ZUNO
+    <animate
+      attributeName="y"
+      values="108;101;108;115;108"
+      dur="3s"
+      repeatCount="indefinite"
     />
+  </text>
+</svg>
 
-    <text
-      x="50%"
-      y="55%"
-      text-anchor="middle"
-      dominant-baseline="middle"
-      font-family="Arial, sans-serif"
-      font-size="80"
-      font-weight="900"
-      fill="url(#gradient)"
-      filter="url(#glow)"
-    >
-      zuno
-
-      <animateTransform
-        attributeName="transform"
-        type="translate"
-        values="0 0; 0 -8; 0 0; 0 8; 0 0"
-        dur="3s"
-        repeatCount="indefinite"
-      />
-    </text>
-  </svg>
-</h1>
+</div>
